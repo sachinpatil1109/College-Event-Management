@@ -1,0 +1,235 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@android:color/white">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Event Name (Read-only) -->
+        <TextView
+            android:id="@+id/eventName"
+            android:layout_marginBottom="10dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:paddingBottom="8dp"
+            android:text="Event Name"
+            android:textAlignment="center"
+            android:textColor="@android:color/black"
+            android:textSize="30sp"
+            android:textStyle="bold" />
+
+        <!-- Student Name -->
+        <EditText
+            android:id="@+id/studentName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Enter your name ( SN ,YN ,FN )"
+            android:layout_marginBottom="10dp"
+            android:inputType="textPersonName"
+            android:minHeight="48dp"
+            android:padding="12dp"
+            android:textColor="@android:color/black"
+            android:textSize="16sp" />
+
+        <!-- Student Email (Read-only, fetched from Firebase) -->
+        <TextView
+            android:id="@+id/studentEmail"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="10dp"
+            android:text="Loading email..."
+            android:padding="12dp"
+            android:height="48dp"
+            android:textSize="16sp"
+            android:textColor="@android:color/black"
+            android:paddingTop="8dp"
+            android:paddingBottom="8dp" />
+
+        <!-- Phone Number -->
+        <EditText
+            android:id="@+id/phoneNumber"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="10dp"
+            android:hint="Enter your phone number"
+            android:inputType="phone"
+            android:maxLength="10"
+            android:minHeight="48dp"
+            android:padding="12dp"
+            android:textColor="@android:color/black"
+            android:textSize="16sp" />
+
+        <!-- Branch (Replaced with Spinner) -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textStyle="bold"
+            android:padding="12dp"
+            android:layout_marginTop="10dp"
+            android:text="Branch :"
+            android:layout_marginBottom="10dp"
+            android:textSize="15sp"
+            android:textColor="@android:color/black"
+            android:paddingTop="12dp"
+            android:paddingBottom="4dp"/>
+
+        <Spinner
+            android:id="@+id/branchSpinner"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="12dp"
+            android:minHeight="48dp"
+            android:layout_marginBottom="10dp"/>
+
+        <!-- Class (Replaced with RadioGroup) -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textStyle="bold"
+            android:text="Class :"
+            android:padding="12dp"
+            android:layout_marginBottom="10dp"
+            android:layout_marginTop="10dp"
+            android:textSize="15sp"
+            android:textColor="@android:color/black"
+            android:paddingTop="12dp"
+            android:paddingBottom="4dp"/>
+
+
+        <RadioGroup
+            android:id="@+id/classRadioGroup"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:paddingBottom="8dp">
+
+            <RadioButton
+                android:id="@+id/radioFE"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="FE"
+                android:layout_weight="1"
+                android:minHeight="48dp"/>
+
+            <RadioButton
+                android:id="@+id/radioSE"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="SE"
+                android:minHeight="48dp"/>
+
+            <RadioButton
+                android:id="@+id/radioTE"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="TE"
+                android:minHeight="48dp"/>
+
+            <RadioButton
+                android:id="@+id/radioBE"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="BE"
+                android:layout_weight="1"
+                android:minHeight="48dp"/>
+        </RadioGroup>
+
+        <!-- Payment Mode -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textStyle="bold"
+            android:text="Payment Mode :"
+            android:padding="12dp"
+            android:layout_marginBottom="10dp"
+           android:layout_marginTop="10dp"
+            android:textSize="15sp"
+            android:textColor="@android:color/black"
+            android:paddingTop="12dp"
+            android:paddingBottom="4dp"/>
+
+        <RadioGroup
+            android:id="@+id/paymentModeGroup"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:paddingBottom="8dp">
+
+            <RadioButton
+                android:id="@+id/radioCash"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="5dp"
+                android:text="Cash"
+                android:layout_weight="1"/>
+
+            <RadioButton
+                android:id="@+id/radioOnline"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="5dp"
+                android:text="Online"
+                android:layout_weight="1"/>
+        </RadioGroup>
+
+        <!-- Payment Screenshot Upload (Visible only for Online) -->
+        <LinearLayout
+            android:id="@+id/paymentScreenshotContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone"
+            android:paddingBottom="8dp">
+
+            <Button
+                android:id="@+id/btnUploadScreenshot"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Upload Payment Screenshot"
+                android:layout_gravity="center"/>
+
+            <com.example.sachincem.CustomPaymentImageView
+                android:id="@+id/paymentScreenshotPreview"
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:layout_gravity="center"
+                android:visibility="gone"/>
+        </LinearLayout>
+
+        <!-- Submit and Cancel Buttons -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:paddingTop="8dp">
+
+            <Button
+                android:id="@+id/btnSubmit"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_weight="1"
+                android:text="Submit"
+                android:textColor="@android:color/white"
+                android:backgroundTint="@color/admin_event"
+                android:layout_marginEnd="8dp"/>
+
+            <Button
+                android:id="@+id/btnCancel"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_weight="1"
+                android:text="Cancel"
+                android:textColor="@android:color/white"
+                android:backgroundTint="@android:color/darker_gray"/>
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

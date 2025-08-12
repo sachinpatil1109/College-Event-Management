@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="std_home">#1194AA</color>
+    <color name="std_event">#C93790</color>
+    <color name="std_register">#AE7E0F</color>
+    <color name="std_profile">#5B37B7</color>
+
+    <color name="std_home_20">#331194AA</color>
+    <color name="std_event_20">#33C93790</color>
+    <color name="std_register_20">#33AE7E0F</color>
+    <color name="std_profile_20">#335B37B7</color>
+
+    <color name="admin_event">#1194AA</color>
+    <color name="admin_std">#C93790</color>
+    <color name="admin_add">#AE7E0F</color>
+    <color name="admin_profile">#5B37B7</color>
+
+    <color name="admin_event_20">#331194AA</color>
+    <color name="admin_std_20">#33C93790</color>
+    <color name="admin_add_20">#33AE7E0F</color>
+    <color name="admin_profile_20">#335B37B7</color>
+
+    <color name="primary">#6200EE</color>
+    <color name="red">#D32F2F</color>
+    <color name="light_gray">#F5F5F5</color>
+
+    <color name="light_blue_100">#BBDEFB</color> <!-- Light blue for input background -->
+    <color name="light_blue_200">#90CAF9</color> <!-- Light blue for icon tint -->
+    <color name="red_300">#EF5350</color> <!-- Accent red for delete actions -->
+    <color name="gray_300">#BFE3EB</color> <!-- Subtle gray for hints -->
+
+    <color name="light_blue_500">#FF0288D1</color>
+    <color name="red_500">#FFEF5350</color>
+    <color name="green_500">#FF4CAF50</color>
+
+
+</resources>

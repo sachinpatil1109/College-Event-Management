@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "897489294849",
+    "project_id": "newclgeventmanage-e20f2",
+    "storage_bucket": "newclgeventmanage-e20f2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:897489294849:android:b3b83faea3e7f4f56d9200",
+        "android_client_info": {
+          "package_name": "com.cscorner.newclgeventmanage"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCF3cn7zxXFkCoxUiDjwSTTRvFqKoTad00"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:897489294849:android:7191006be80bf36c6d9200",
+        "android_client_info": {
+          "package_name": "com.example.sachincem"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCF3cn7zxXFkCoxUiDjwSTTRvFqKoTad00"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

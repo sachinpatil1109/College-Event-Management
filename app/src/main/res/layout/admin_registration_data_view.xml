@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="8dp"
+    app:cardCornerRadius="8dp"
+    app:cardElevation="4dp"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:id="@+id/adminEventName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Event Name"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:paddingBottom="4dp" />
+
+        <TextView
+            android:id="@+id/adminStudentName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Student Name: "
+            android:textSize="16sp"
+            android:paddingBottom="2dp" />
+
+        <TextView
+            android:id="@+id/adminEmail"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Email: "
+            android:textSize="16sp"
+            android:paddingBottom="2dp" />
+
+        <TextView
+            android:id="@+id/adminPhone"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Phone: "
+            android:textSize="16sp"
+            android:paddingBottom="2dp" />
+
+        <TextView
+            android:id="@+id/adminBranch"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Branch: "
+            android:textSize="16sp"
+            android:paddingBottom="2dp" />
+
+        <TextView
+            android:id="@+id/adminClass"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Class: "
+            android:textSize="16sp"
+            android:paddingBottom="2dp" />
+
+        <TextView
+            android:id="@+id/adminPaymentMode"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Payment Mode: "
+            android:textSize="16sp"
+            android:paddingBottom="2dp" />
+
+        <TextView
+            android:id="@+id/adminTimestamp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Registered On: "
+            android:textSize="16sp" />
+    </LinearLayout>
+</androidx.cardview.widget.CardView>
